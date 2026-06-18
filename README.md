@@ -1,1 +1,1 @@
-# Micro-Hydro.Channel.graph
+# MicroHydro.Channel.graph
